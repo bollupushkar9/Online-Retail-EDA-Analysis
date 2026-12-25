@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+# The UCI workbook is downloaded locally and is intentionally not committed.
+data/raw/*.xlsx
+data/raw/*.zip
+data/processed/*
